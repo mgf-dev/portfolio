@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+        <link rel="stylesheet" href="../style.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="De Rust a la eficiencia energética: cómo la optimización del software reduce el consumo de recursos y qué ganan los consumidores."
+        />
+        <meta name="author" content="Marcos González" />
+        <meta name="theme-color" content="#f8f1e4" />
+        <meta name="robots" content="index, follow" />
+        <link
+            rel="canonical"
+            href="https://mgonzalez.me/posts/como-la-optimizacion-sera-clave-para-el-software-del-futuro.html"
+        />
+        <meta
+            property="og:title"
+            content="Cómo la optimización será clave para el software del futuro | Marcos González"
+        />
+        <meta
+            property="og:description"
+            content="De Rust a la eficiencia energética: cómo la optimización del software reduce el consumo de recursos y qué ganan los consumidores."
+        />
+        <meta
+            property="og:url"
+            content="https://mgonzalez.me/posts/como-la-optimizacion-sera-clave-para-el-software-del-futuro.html"
+        />
+        <meta property="og:type" content="article" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <title>
+            Cómo la optimización será clave para el software del futuro | Marcos
+            González
+        </title>
+
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "headline": "Cómo la optimización será clave para el software del futuro",
+                "description": "De Rust a la eficiencia energética: cómo la optimización del software reduce el consumo de recursos y qué ganan los consumidores.",
+                "datePublished": "2026-12-28",
+                "dateModified": "2026-12-28",
+                "inLanguage": "es",
+                "url": "https://mgonzalez.me/posts/como-la-optimizacion-sera-clave-para-el-software-del-futuro.html",
+                "author": {
+                    "@type": "Person",
+                    "name": "Marcos González",
+                    "url": "https://mgonzalez.me"
+                }
+            }
+        </script>
+    </head>
+
+    <body>
+        <header>
+            <a href="../index.html"
+                ><img src="../images/logo.svg" alt="logo"
+            /></a>
+            <nav>
+                <a href="../blog.html">Blog</a>
+                <a download href="../CV_Marcos_Gonzalez_Fernandez.pdf">CV</a>
+                <a class="header_button" href="https://github.com/mgf-dev">
+                    <img src="../images/github.svg" alt="Github" />
+                </a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <article class="post">
+                    <header class="post-header">
+                        <p class="post-meta">
+                            <time datetime="2026-12-28">28 dic 2026</time>
+                            · 4 min
+                        </p>
+                        <h1 class="post-title">
+                            Cómo la optimización será clave para el software del
+                            futuro
+                        </h1>
+                    </header>
+
+                    <img
+                        class="post-cover"
+                        src="../images/thumbnails/como-la-optimizacion-sera-clave-para-el-software-del-futuro.webp"
+                        alt=""
+                        width="960"
+                        height="540"
+                    />
+
+                    <div class="post-body">
+                        <p class="post-lead">
+                            Recientemente he estado viendo cómo proyectos grandes
+                            como Discord u OpenCode están reduciendo drásticamente
+                            el uso de recursos computacionales, y cómo proyectos
+                            nuevos como el buscador Ladybird tienen en mente el uso
+                            de memoria en el diseño mismo. Personalmente me parece
+                            una noticia fantástica que merece ser aplaudida, y en
+                            este artículo quiero desglosar por qué el rendimiento
+                            de las aplicaciones está mejorando notablemente, en
+                            qué afecta a los consumidores y cómo esta oleada de
+                            optimización del software podría acercarnos a un
+                            código más sostenible, seguro y accesible para todos.
+                        </p>
+
+                        <h2>Rust: el fichaje estrella para la optimización</h2>
+
+                        <p>
+                            Comencé a usar Rust hace poco más de un año y he de
+                            admitir que al inicio no me resultó agradable. No
+                            obstante, cuando comencé a programar más
+                            <em>low-level</em> con C, empecé a entender por qué
+                            este lenguaje nació. Programar en C me resulta
+                            agradable, si no fuera por el infierno que supone
+                            programar todas las estructuras básicas de datos
+                            desde cero, y el hecho de no tener una forma sencilla
+                            de añadir librerías al proyecto. La otra opción era
+                            utilizar lenguajes de más alto nivel, pero algo dentro
+                            de mí no se sentía cómodo sabiendo que el binario
+                            final sería notablemente más grande que con C.
+                        </p>
+
+                        <p>
+                            Una vez le di la oportunidad que se merecía Rust lo
+                            comprendí todo. De hecho, a día de hoy puedo decir
+                            que es de mis lenguajes favoritos por cómo el
+                            compilador está pendiente del más mínimo detalle de
+                            memoria y cómo está diseñada la librería estándar. De
+                            hecho, Rust es una de las principales razones por las
+                            que el software está empezando a ser optimizado en
+                            masa.
+                        </p>
+
+                        <p>
+                            Poniéndonos en contexto: Rust permite tener binarios
+                            tan rápidos como C (a veces incluso más rápidos),
+                            además de solucionar el tema de las librerías, de
+                            tener estructuras de datos como <code>Vec</code> en
+                            su librería estándar, es extremadamente seguro a la
+                            hora de manejar memoria dinámica y cuenta con
+                            frameworks como Tauri que permiten hacer aplicaciones
+                            nativas utilizando el motor del navegador (pero sin
+                            empaquetarlo como lo hacen otros como Electron)
+                            usando Rust para el backend.
+                        </p>
+
+                        <p>
+                            No sólo eso, con el avance de la inteligencia
+                            artificial es cada vez más rentable programar en Rust,
+                            permitiendo a empresas crear software seguro y rápido
+                            al mismo tiempo. En 2020, Discord reescribió un
+                            servicio interno (el que recuerda qué mensajes ha
+                            leído cada usuario) de Go a Rust. Precisamente
+                            eliminando el recolector de basura de Go se
+                            optimizaron los tiempos de manera sublime.
+                        </p>
+
+                        <h2>Mejoras sustanciales en el uso de recursos</h2>
+
+                        <p>
+                            En los últimos años muchos programas han sido
+                            reescritos parcial o totalmente para utilizar Rust y
+                            alternativas más seguras y rápidas, así como otros
+                            programas escritos desde cero usando Rust. Por
+                            ejemplo, <strong>Zed</strong> es un editor de código
+                            escrito en Rust, pudiendo utilizar menos del 5% de
+                            memoria RAM que necesita
+                            <strong>Visual Studio Code</strong>
+                            (<a href="https://zed.dev/compare/vscode"
+                                >unos 600MB para Zed vs. 3-4GB para VSCode</a
+                            >).
+                        </p>
+
+                        <figure>
+                            <img
+                                src="../images/performance-benchmark-3336079798-dither.webp"
+                                alt="Gráfico de barras comparando Zed, Sublime Text, VS Code y CLion en tiempo de arranque, uso de memoria y latencia de inserción"
+                                width="640"
+                                height="480"
+                            />
+                            <figcaption>
+                                Comparativa de rendimiento entre Zed, Sublime
+                                Text, VS Code y CLion.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            OpenCode, por otra parte, anunció en su
+                            <a href="https://opencode.ai/changelog#v2.6.0"
+                                >actualización 2.6.0</a
+                            >
+                            que iban a abandonar Electron para usar Rust sobre
+                            Rune, lo que lo permitió ser
+                            <strong>100 veces más rápido</strong> y tener
+                            instaladores un
+                            <strong>40% más pequeños</strong>.
+                        </p>
+
+                        <p>
+                            Discord está también reescribiendo el cliente de sus
+                            apps de escritorio y móvil con un núcleo Rust
+                            compartido y GPUI en lugar de Electron y React
+                            Native.
+                        </p>
+
+                        <h2>¿Cómo se traduce esto a los consumidores?</h2>
+
+                        <p>
+                            La optimización no sólo afecta a las empresas de
+                            manera positiva, y en este caso me atrevo a decir que
+                            afecta aún más positivamente a los consumidores. Un
+                            uso menor de memoria RAM, CPU y memoria en disco (por
+                            consiguiente, menos uso de ancho de banda para
+                            descargar) permite no sólo que los consumidores
+                            tengan una experiencia más fluida, sino que puedan
+                            sacarle más partido a sus dispositivos.
+                        </p>
+
+                        <p>
+                            Además, si el uso de recursos deja de crecer a pasos
+                            agigantados, también puede ayudar a frenar la
+                            obsolescencia de los dispositivos (por parte del
+                            software). Un uso menor de los recursos del
+                            dispositivo permite que dispositivos antiguos puedan
+                            seguir usando dicho software más tiempo.
+                        </p>
+
+                        <p>
+                            Si esto además se traduce a optimizaciones en
+                            máquinas extremadamente demandantes energéticamente
+                            (como los centros de datos), estamos hablando de un
+                            mejor uso de los recursos naturales como la
+                            electricidad.
+                        </p>
+
+                        <h2>El software del futuro</h2>
+
+                        <p>
+                            Los lenguajes de programación nacieron para no tener
+                            que escribir código máquina o ensamblador a mano, y
+                            proporcionaban abstracciones para ello. Sin embargo,
+                            el objetivo era intentar hacer que el código fuera lo
+                            más parecido al lenguaje natural.
+                        </p>
+
+                        <p>
+                            Hoy en día esto es parcialmente posible gracias a la
+                            IA, y digo parcialmente porque los modelos no son
+                            deterministas, por lo que un prompt sigue sin ser una
+                            forma de código. Sin embargo, si estos modelos siguen
+                            programando en lenguajes como Rust (y sus futuros
+                            sucesores), quiero creer que el código en el futuro
+                            será eficiente y seguro casi por defecto. Por
+                            supuesto, siempre queda el fallo humano (e incluso de
+                            la IA) a la hora de programar, pero precisamente en
+                            eso brillan los compiladores tan exigentes como el de
+                            Rust.
+                        </p>
+
+                        <p>
+                            Con el creciente precio de los componentes de
+                            hardware, me alegra saber que existen proyectos de
+                            software grandes que están siendo optimizados y
+                            obteniendo tan buenos resultados en ello. Y ahora que
+                            mucha más gente puede programar software desde su
+                            casa con un agente de IA, sería lógico que la
+                            optimización fuera una parte más del servicio que dan
+                            los proyectos.
+                        </p>
+                    </div>
+
+                    <footer class="post-footer">
+                        <a href="../blog.html">← Todas las entradas</a>
+                    </footer>
+                </article>
+            </section>
+        </main>
+        <footer>
+            <p>Hecho con 💙 por Marcos González</p>
+        </footer>
+    </body>
+</html>
